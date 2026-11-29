@@ -1,0 +1,12 @@
+# Dependencies installed by npm (can be restored with "npm install")
+node_modules/
+
+# Local data and cache created by wrangler (includes the local D1 database)
+.wrangler/
+
+# Secrets and local environment variables - never commit these
+.dev.vars*
+.env*
+
+# macOS Finder metadata
+.DS_Store
