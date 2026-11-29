@@ -10,3 +10,6 @@ node_modules/
 
 # macOS Finder metadata
 .DS_Store
+
+# Personal working notes, kept on this machine only
+CLAUDE.md

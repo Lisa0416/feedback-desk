@@ -1,11 +1,18 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-  // Worker name, also used in the *.workers.dev URL
-  "name": "feedback-desk",
-  // Pins the Workers runtime behavior to this date
-  "compatibility_date": "2026-11-27",
-  // Static files (HTML/CSS/JS) served by the Worker
-  "assets": {
-    "directory": "./public"
-  }
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Worker name, also used in the *.workers.dev URL
+	"name": "feedback-desk",
+	// Pins the Workers runtime behavior to this date
+	"compatibility_date": "2026-11-27",
+	// Static files (HTML/CSS/JS) served by the Worker
+	"assets": {
+		"directory": "./public"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "feedback-desk-db",
+			"database_id": "ab30d90a-daa5-4d8e-b4ff-abae8b72686b"
+		}
+	]
 }
