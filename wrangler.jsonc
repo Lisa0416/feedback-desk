@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Worker name, also used in the *.workers.dev URL
+  "name": "feedback-desk",
+  // Pins the Workers runtime behavior to this date
+  "compatibility_date": "2026-11-27",
+  // Static files (HTML/CSS/JS) served by the Worker
+  "assets": {
+    "directory": "./public"
+  }
+}

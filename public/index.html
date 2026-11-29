@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Feedback - Feedback Desk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Customer Feedback</h1>
+    <p>Tell us about your experience with our service.</p>
+
+    <!-- The attributes below are for user convenience only.
+         Real validation must happen on the server. -->
+    <form id="feedback-form" method="post">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" maxlength="50" required>
+
+      <label for="email">Email (optional)</label>
+      <input id="email" name="email" type="email">
+
+      <label for="rating">Rating</label>
+      <select id="rating" name="rating" required>
+        <option value="">Select a rating</option>
+        <option value="5">5 - Very satisfied</option>
+        <option value="4">4 - Satisfied</option>
+        <option value="3">3 - Neutral</option>
+        <option value="2">2 - Dissatisfied</option>
+        <option value="1">1 - Very dissatisfied</option>
+      </select>
+
+      <label for="comment">Comment</label>
+      <textarea id="comment" name="comment" rows="5" maxlength="500" required></textarea>
+
+      <button type="submit">Submit feedback</button>
+    </form>
+
+    <!-- Success and error messages appear here -->
+    <p id="message" class="message" role="status"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
