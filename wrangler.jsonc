@@ -4,6 +4,8 @@
 	"name": "feedback-desk",
 	// Pins the Workers runtime behavior to this date
 	"compatibility_date": "2026-11-27",
+	// Entry point of the API code
+	"main": "src/index.js",
 	// Static files (HTML/CSS/JS) served by the Worker
 	"assets": {
 		"directory": "./public"
