@@ -73,3 +73,36 @@ button:disabled {
   opacity: 0.6;
   cursor: wait;
 }
+
+nav {
+  text-align: right;
+}
+
+.summary {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.feedback-list {
+  padding: 0;
+  list-style: none;
+}
+
+.feedback-list li {
+  padding: 12px 0;
+  border-top: 1px solid #e4e7eb;
+  /* Break very long words so they stay inside the box */
+  overflow-wrap: anywhere;
+}
+
+.feedback-list time {
+  display: block;
+  font-size: 0.85rem;
+  color: #616e7c;
+}
+
+.feedback-list p {
+  margin: 8px 0 0;
+  /* Keep the line breaks typed by the user */
+  white-space: pre-wrap;
+}
